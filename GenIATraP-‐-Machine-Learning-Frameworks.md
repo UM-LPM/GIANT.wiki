@@ -25,7 +25,6 @@ Many machine learning frameworks support **parallel processing and distributed t
 Popular machine learning frameworks have active developer communities that contribute to regular updates, new features, and bug fixes. This ensures that users always have access to the latest advancements in AI research and implementation.
 ## Machine Learning Frameworks in GenIATraP
 **GenIATraP** is designed to be **framework-agnostic**, meaning it can integrate with multiple machine learning frameworks. Currently, it primarily supports the [**EARS (Evolutionary Algorithm Rating System) framework**](https://github.com/UM-LPM/EARS). Nevertheless, the framework can be easily extended with any other machine learning framework, such as DEEP, PyTorch, TensorFlow and others.
-## Summary and Next Steps
-Currently, **EARS** is the primary machine learning framework integrated with GenIATraP, providing advanced evolutionary algorithm-based training for AI agents. However, the platform is designed to support multiple ML frameworks, making it **flexible and extensible** for a variety of AI research needs.
 
-For a more comprehensive overview of the **EARS framework**, including its architecture, customization options, and usage guides, refer to the [**EARS framework overview**](/docs/GenIATraP_machine_learning_framework_ears_overview.md).
+## Summary
+Currently, **EARS** is the primary machine learning framework integrated with GenIATraP, providing advanced evolutionary algorithm-based training for AI agents. However, the platform is designed to support multiple ML frameworks, making it **flexible and extensible** for a variety of AI research needs.
