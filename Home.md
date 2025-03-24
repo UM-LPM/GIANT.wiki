@@ -17,14 +17,3 @@ GenIATraP is designed with a highly modular structure, ensuring that each compon
 - Visualization tools for comparing different methods
 
 For a detailed description of these functionalities see [GenIATrap overview](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/wiki/GenIATraP-Overview).
-
-# Releases & Documentation
-
-
-# Publications
-If you use GenIATrap, please include this citation as a reference to the platform.
-
-```
-Insert bib text of a paper here
-```
-
