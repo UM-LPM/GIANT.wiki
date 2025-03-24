@@ -1,5 +1,3 @@
-# AI Controllers
-
 AI Controllers define **how non-player characters (NPCs) and agents** behave in a game environment. Whether controlling **enemy behavior, friendly NPCs, or AI-driven players**, AI controllers are responsible for **decision-making, movement, and interaction**.
 
 Game AI can range from **simple rule-based systems** to **complex machine learning models** that adapt and evolve over time. This page covers:
