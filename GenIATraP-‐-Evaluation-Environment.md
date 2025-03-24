@@ -1,5 +1,3 @@
-# GenIATraP - Evaluation Environment
-
 An **evaluation environment** is a controlled digital space designed to test, train, and assess AI agents in a structured and repeatable manner. These environments provide **realistic or abstract simulations** where agents can interact, learn, and be evaluated based on their performance.
 
 For AI research and development, an evaluation environment is essential for:
