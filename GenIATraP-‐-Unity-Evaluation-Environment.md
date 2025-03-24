@@ -21,7 +21,7 @@ An **Agent** in GenIATraP performs several key **tasks** within the evaluation p
 ### Agent Architecture and Components
 The structure of an **Agent** and its key components is illustrated in the image below. Each agent consists of multiple essential components that define its behavior, interaction with the environment, and role within the evaluation framework.
 
-![Agent Scheme](/docs/images/agent_scheme.png)
+![Agent Scheme](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/blob/platform_refactor/docs/images/agent_scheme.png?raw=true)
 
 #### Agent Component
 The **Agent Component** serves as the central entity that encapsulates all key functionalities of an agent. It manages critical subsystems, including the **Agent Controller**, **Action Buffer**, **Agent Fitness**, and other problem-specific systems.
@@ -69,7 +69,7 @@ When multiple individuals are grouped together, they form a **Team**. In a team-
 
 Once teams are defined, they can participate in a **Match**. A match consists of at least one team and each team consists of at least on individual, depending on the requirements of the specific problem domain. Currently, different teams operate **independently**, meaning that inter-team cooperation is not supported—each team functions autonomously within its own strategy.
 
-![Individual Scheme](/docs/images/individual_scheme.png)
+![Individual Scheme](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/blob/platform_refactor/docs/images/individual_scheme.png?raw=true)
 
 ## Simulation
 A **Simulation** is one of the core processes through which predefined matches are **evaluated** within the platform. It consists of several key components:
@@ -105,13 +105,13 @@ The **Environment Controller** acts as the **central orchestration component** o
 3. **Execution** – The simulation progresses through **fixed updates**, where agent behaviors, interactions, and physics-based calculations (such as collisions) are processed.
 4. **Termination** – The simulation continues running until the defined termination criteria are met.
 
-![Simulation Scheme](/docs/images/simulation_scheme.png)
+![Simulation Scheme](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/blob/platform_refactor/docs/images/simulation_scheme.png?raw=true)
 
 ### Ensuring Deterministic Environment
 ⚠️ **Important:** A deterministic environment is a crucial aspect of an evaluation environment, as it guarantees the reproducibility of previously conducted experiments. To achieve this, new environments must be designed to meet these requirements. One key consideration is ensuring that all prefabs are unpacked before being added to the scene, as using packed prefabs can compromise the determinism of the simulation.
 ## Communicator
 
-The **Communicator** class is a central component responsible for managing the communication between the Unity environment and [**Coordinator**](/docs/GenIATraP_evaluation_environment_unity_overview.md#coordinator) via an HTTP server. It also facilitates scene management and simulation execution for evaluating agent performance in different game scenarios.
+The **Communicator** class is a central component responsible for managing the communication between the Unity environment and **Coordinator** via an HTTP server. It also facilitates scene management and simulation execution for evaluating agent performance in different game scenarios.
 
 ### Key Responsibilities
 
@@ -192,13 +192,8 @@ The **Coordinator** can be configured using various parameters, allowing users t
 4. **Communicators** evaluates all matches and return the results back to the **Coordinator**.
 5. Once all **Communicators** have submitted their results, the **Coordinator** compiles the data and sends the final evaluation results back to the **Web API**.
 
-![Coordinator Scheme](/docs/images/coordinator_scheme.png)
+![Coordinator Scheme](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/blob/platform_refactor/docs/images/coordinator_scheme.png?raw=true)
 
-## Summary and Next Steps
+## Summary
 
 The **Unity Evaluation Environment** in **GenIATraP** is a flexible and extensible platform for testing, training, and evaluating AI agents in interactive simulations. Built on the **Unity Game Engine**, it allows for the creation of diverse problem domains, from game-like environments to real-world-inspired simulations. It supports multiple AI controllers, including **Neural Networks, Behavior Trees, and Finite State Machines**, allowing for diverse evaluation methods. Users can define custom problem domains and simulation rules, making the environment adaptable to different research and application needs. With built-in **parallel evaluation**, multiple simulations can run simultaneously, significantly improving computational efficiency. The **extensible architecture** ensures seamless integration of new sensors, AI controllers, and simulation parameters, making it a robust tool for AI research, reinforcement learning, and evolutionary algorithms.
-
-In terms of next steps:
-- Learn how to [**add a new problem**](/docs/GenIATraP_add_new_problem_domain.md) in **Unity Evaluation Environment**.
-- Learn how [**Web API**](/docs/GenIATraP_webapi_overview.md) is connected with **Unity Evaluation Environment** and how it works.
-- Learn how [**EARS framework**](/docs/GenIATraP_machine_learning_framework_ears_overview.md) is connected with **Web API** and how an optimization process can be executed.
