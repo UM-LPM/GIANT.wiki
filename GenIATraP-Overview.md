@@ -1,5 +1,3 @@
-# GenIATraP Overview
-
 The **General Intelligent Agents Training Platform (GenIATraP)** is an open-source project that provides a flexible and modular environment for training intelligent agents using a variety of machine-learning techniques. It integrates existing solutions such as metaheuristic frameworks and game engines, enabling seamless training and evaluation of agents. With support for Unity as a simulation environment and the EARS framework for optimization, GenIATraP allows researchers and developers to explore advanced decision-making systems, including Behavior Trees, Neural Networks, and evolutionary algorithms.
 
 Agents can be trained in both **Single** and **Multi-Agent** scenarios, leveraging parallelization at two levels: within a single Unity instance and across multiple Unity instances. The platform is designed for extensibility, making introducing new problem domains easy, comparing different training methods, and visualizing results. Additionally, manual testing support enables human players to compete against AI-driven solutions, offering valuable insights into agent performance.
