@@ -17,7 +17,7 @@ The **Machine Learning framework** encompasses a sophisticated suite of algorith
 
 **Web API** serves to effectively bridge the **ML frameworks** and **Evaluation Environments**. Its primary objective is to translate individual representations of solutions within the ML framework into formats (such as programs or trees) that can be interpreted and evaluated by the Evaluation Environment. Subsequently, it relays pertinent information concerning the success of these solutions back to the ML framework.
 
-![Platform General Idea](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/tree/platform_refactor/docs/images/platform_general_idea.png)
+![Platform General Idea](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/blob/platform_refactor/docs/images/platform_general_idea.png?raw=true)
 
 # Optimization Process (Example with EARS framework and Unity Game engine)
 
@@ -43,7 +43,8 @@ The optimization process initiates within the **EARS framework**, where the init
 
 Full optimization process is shown on the image below:
 
-![Platform optimization process](/docs/images/platform_architecture.png)
+![Platform optimization process](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/blob/platform_refactor/docs/images/platform_architecture.png?raw=true)
+
 # Next Step
 Before jumping to platform setup, the following concepts should be known to you:
 - Introduction to [Machine Learning](/docs/introduction_to_machine_learning.md)
