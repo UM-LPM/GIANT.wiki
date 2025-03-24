@@ -77,7 +77,7 @@ A **Simulation** is one of the core processes through which predefined matches a
 - **Match** – Defines which individuals will be evaluated.
 - **Agent Scenario** – Specifies how agents are **spawned** and **controlled** within the environment.
 - **Game Scenario** – Defines the environment in which agents will operate.
-- **Environment Controller** – Manages the entire simulation process and communicates with the [**Communicator**](/docs/GenIATraP_evaluation_environment_unity_overview.md#communicator) component.
+- **Environment Controller** – Manages the entire simulation process and communicates with the **Communicator** component.
 
 ### Spawner
 The platform includes two primary types of **Spawners**:
