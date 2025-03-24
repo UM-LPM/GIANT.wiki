@@ -171,7 +171,3 @@ The platform consists of three parts: **Unity**, **Web API**, and **EARS framewo
 9. Load **`ears_config_robostrike.json`** in the **Configuration** tab.
 10. Press **Run** to start the evolution process. After the process is successfully executed the result should be displayed in the UI.
 
-# Next Steps
-
-- Read the following documentation to learn more about [Evaluation Environments](/docs/GenIATraP_evaluation_environment_overview.md), [Web API](/docs/GenIATraP_webapi_overview.md), and [Machine Learning Frameworks](/docs/GenIATraP_machine_learning_framework_overview.md).
-- If you're already familiar with these, you can continue by checking all [existing problem domains](/docs/GenIATraP_problem_domains.md) or [adding a new problem domain](/docs/GenIATraP_add_new_problem_domain.md)  in the platform.
