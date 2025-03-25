@@ -21,7 +21,7 @@ An **Agent** in GenIATraP performs several key **tasks** within the evaluation p
 ### Agent Architecture and Components
 The structure of an **Agent** and its key components is illustrated in the image below. Each agent consists of multiple essential components that define its behavior, interaction with the environment, and role within the evaluation framework.
 
-![Agent Scheme](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/blob/platform_refactor/docs/images/agent_scheme.png?raw=true)
+![Agent Scheme](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/blob/main/docs/images/agent_scheme.png?raw=true)
 
 #### Agent Component
 The **Agent Component** serves as the central entity that encapsulates all key functionalities of an agent. It manages critical subsystems, including the **Agent Controller**, **Action Buffer**, **Agent Fitness**, and other problem-specific systems.
@@ -69,7 +69,7 @@ When multiple individuals are grouped together, they form a **Team**. In a team-
 
 Once teams are defined, they can participate in a **Match**. A match consists of at least one team and each team consists of at least on individual, depending on the requirements of the specific problem domain. Currently, different teams operate **independently**, meaning that inter-team cooperation is not supported—each team functions autonomously within its own strategy.
 
-![Individual Scheme](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/blob/platform_refactor/docs/images/individual_scheme.png?raw=true)
+![Individual Scheme](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/blob/main/docs/images/individual_scheme.png?raw=true)
 
 ## Simulation
 A **Simulation** is one of the core processes through which predefined matches are **evaluated** within the platform. It consists of several key components:
@@ -105,7 +105,7 @@ The **Environment Controller** acts as the **central orchestration component** o
 3. **Execution** – The simulation progresses through **fixed updates**, where agent behaviors, interactions, and physics-based calculations (such as collisions) are processed.
 4. **Termination** – The simulation continues running until the defined termination criteria are met.
 
-![Simulation Scheme](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/blob/platform_refactor/docs/images/simulation_scheme.png?raw=true)
+![Simulation Scheme](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/blob/main/docs/images/simulation_scheme.png?raw=true)
 
 ### Ensuring Deterministic Environment
 ⚠️ **Important:** A deterministic environment is a crucial aspect of an evaluation environment, as it guarantees the reproducibility of previously conducted experiments. To achieve this, new environments must be designed to meet these requirements. One key consideration is ensuring that all prefabs are unpacked before being added to the scene, as using packed prefabs can compromise the determinism of the simulation.
@@ -192,7 +192,7 @@ The **Coordinator** can be configured using various parameters, allowing users t
 4. **Communicators** evaluates all matches and return the results back to the **Coordinator**.
 5. Once all **Communicators** have submitted their results, the **Coordinator** compiles the data and sends the final evaluation results back to the **Web API**.
 
-![Coordinator Scheme](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/blob/platform_refactor/docs/images/coordinator_scheme.png?raw=true)
+![Coordinator Scheme](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/blob/main/docs/images/coordinator_scheme.png?raw=true)
 
 ## Summary
 
