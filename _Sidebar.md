@@ -12,7 +12,7 @@
 	- [Collector Problem Domain](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/wiki/Collector-Problem-Domain)
 	- [RoboStrike Problem Domain](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/wiki/Robostrike-Problem-Domain)
 	- [Soccer Problem Domain](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/wiki/Soccer-problem-domain)
-	- [Bomberman Problem Domain](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/wiki/Bomberman-Problem-Domain)
+	- [BombClash Problem Domain](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/wiki/BombClash-Problem-Domain)
 - [GenIATraP - Machine Learning Frameworks](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/wiki/GenIATraP-%E2%80%90-Machine-Learning-Frameworks)
 	- [EARS Overview](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/wiki/GenIATraP-%E2%80%90-EARS-Overview)
 - [GenIATraP - Evaluation Environments](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/wiki/GenIATraP-%E2%80%90-Evaluation-Environment)
