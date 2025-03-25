@@ -3,20 +3,20 @@ The platform currently includes four implemented problem domains: **RoboStrike**
 ## RoboStrike Problem Domain
 [**RoboStrike**](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/wiki/Robostrike-Problem-Domain) is a **multi-agent** combat simulation where agents are represented as tanks and placed in a strategic battle arena. Agents must navigate obstacles, track opponents, and use efficient attack and evasion strategies to survive and eliminate opponents.
 
-<center><img src="https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/blob/platform_refactor/docs/images/robostrikeProblemDomain/robostrike_problem_domain_main.png?raw=true" alt="Robostrike" width="600"/></center>
+<center><img src="https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/blob/main/docs/images/robostrikeProblemDomain/robostrike_problem_domain_main.png?raw=true" alt="Robostrike" width="600"/></center>
 
 
 ## Soccer Problem Domain
 [**Soccer**](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/wiki/Soccer-problem-domain): A **multi-agent** soccer environment where agents compete to score goals by strategically positioning themselves, passing, and shooting. The challenge lies in teamwork, spatial awareness, and decision-making under dynamic conditions.
 
-<center><img src="https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/blob/platform_refactor/docs/images/soccerProblemDomain/soccer_problem_domain_main.png?raw=true" alt="Soccer" width="600"/></center>
+<center><img src="https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/blob/main/docs/images/soccerProblemDomain/soccer_problem_domain_main.png?raw=true" alt="Soccer" width="600"/></center>
 
 ## Collector Problem Domain
 [**Collector**](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/wiki/Collector-Problem-Domain) is a **single-agent** environment where agents navigate a map to collect scattered resources while avoiding obstacles. The goal is to optimize movement efficiency and maximize resource collection within a given time frame.
 
-<center><img src="https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/blob/platform_refactor/docs/images/collectorProblemDomain/collector_problem_domain_main.png?raw=true" alt="Collector" width="600"/></center>
+<center><img src="https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/blob/main/docs/images/collectorProblemDomain/collector_problem_domain_main.png?raw=true" alt="Collector" width="600"/></center>
 
 ## BombClash Problem Domain
 [**BombClash**](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/wiki/BombClash-Problem-Domain) is a **multi-agent** environment inspired by the classic Bomberman game, where agents strategically place bombs to destroy obstacles and eliminate opponents while avoiding explosions. Success requires careful planning, opponent prediction, and tactical movement.
 
-<center><img src="https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/blob/platform_refactor/docs/images/bombClashProblemDomain/bombClash_problem_domain_main.png?raw=true" alt="BombClash" width="600"/></center>
+<center><img src="https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/blob/main/docs/images/bombClashProblemDomain/bombClash_problem_domain_main.png?raw=true" alt="BombClash" width="600"/></center>
