@@ -7,7 +7,7 @@ The platform consists of three parts: **Unity**, **Web API**, and **EARS framewo
 4. Add and open the cloned project in the Unity Hub.
 5. Configure Unity Editor (Edit -> Project Settings -> Physics) if the settings don't match the ones displayed in the image below.
    
-![Unity Editor Configuration](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/blob/platform_refactor/docs/images/unity_editor_config.png?raw=true)
+![Unity Editor Configuration](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/blob/main/docs/images/unity_editor_config.png?raw=true)
    
 6. To test run the Unity setup, navigate to **Assets -> Problem Domains -> Robostrike** and open **RobostrikeBaseScene** and in your API platform of choice create the following request:
    
@@ -134,7 +134,7 @@ The platform consists of three parts: **Unity**, **Web API**, and **EARS framewo
 2. Clone [EARS repository](https://github.com/UM-LPM/EARS.git) from GitHub.
 3. Open the cloned project in IntelliJ IDEA
 4. Create a run configuration (If not already defined).
-   ![EARS Run Configuration](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/blob/platform_refactor/docs/images/ears_run_configuration.png?raw=true)
+   ![EARS Run Configuration](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/blob/main/docs/images/ears_run_configuration.png?raw=true)
 5. Update file ./.idea/gradle.xml.
 
    ```xml
