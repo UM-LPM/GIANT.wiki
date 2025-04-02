@@ -140,7 +140,9 @@ The division of MAS based on **general agent organization**:
     - Interactions between agents in the group can be quite arbitrary, and the goals or roles assigned to individual agents may change over time based on improvements resulting from the team's performance.
     - Large teams allow for better situational awareness and more important information. However, this impacts the learning or integration of individual agents' experiences into a unified team framework.
     - A smaller group enables faster learning, but due to a limited view of the environment, it does not allow for optimal performance.  When choosing the optimal team size, a compromise must be found between learning and performance. → This increases computational costs, which are much higher than those in coalition-based multi-agent system architectures.
-  ![Hierarchical Organization](/docs/images/mas_team_agent_org.png)
+  
+![Hierarchical Organization](https://github.com/UM-LPM/GIANT/raw/main/docs/images/mas_team_agent_org.png)
+
 ### MAS Properties
 - **Leadership** (leader-follower; without leader): In the leader-follower approach, the leader determines actions for all other agents, whereas in the no-leader approach, agents decide their actions independently. Followers communicate among themselves to determine the leader's position. The leader can be predefined or selected by the agents, and it may be static or dynamic, moving through the space.
 - **Decision function** (linear; nonlinear): In a linear MAS, an agent's decision is proportional to the environmental parameters it perceives (e.g., a thermostat turns off the heater when the temperature reaches a threshold). These are easy to analyze mathematically. In nonlinear MAS, an agent's decision is not proportional to perceived metrics due to nonlinear input data (e.g., several airplanes must agree on the tilt angle, which is affected by ground location and tilt angle).
@@ -151,7 +153,7 @@ The division of MAS based on **general agent organization**:
 - **Data transmission frequency** (time triggers, event triggers): Refers to the problem of whether to send acquired data based on a time interval or when a specific trigger event occurs.
 - **Mobility** (static agents, dynamic agents)
 
-For a more detailed description of Single-Agent and Multi-Agent Systems please refer to the [references](/docs/single_and_multi_agent_systems.md/#references) listed below. 
+For a more detailed description of Single-Agent and Multi-Agent Systems please refer to the [references](https://github.com/UM-LPM/GIANT/wiki/Introduction-to-Single%E2%80%90Agent-and-Multi%E2%80%90Agent-Systems#references) listed below. 
 
 ## References
 - Multi-agent system, https://en.wikipedia.org/wiki/Multi-agent_system
