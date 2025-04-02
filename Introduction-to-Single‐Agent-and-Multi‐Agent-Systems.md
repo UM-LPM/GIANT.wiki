@@ -39,7 +39,7 @@ Agents can be further classified as **weak** or **strong** based on their capabi
 
 The typical composition of an autonomous agent is depicted in the diagram below:
 
-![Agent Architecture](/docs/images/agent_architecture.png)
+![Agent Architecture](https://github.com/UM-LPM/GIANT/raw/main/docs/images/agent_architecture.png)
 
 In gaming environments, autonomous agents often follow a goal-directed architecture. Agents decide which goal to pursue based on periodic checks, with each goal linked to an algorithm that dictates rational behavior. Teams of evolving agents decide on goals based on a **decision tree** developed through **genetic programming**.
 
@@ -112,7 +112,9 @@ The division of MAS based on **general agent organization**:
     - **Simple Hierarchy:** Only the agent at the highest level can make decisions. The problem with this organization is the “single point failure.”
     - **Uniform Hierarchy:** Authority is distributed among different agents to increase efficiency, fault tolerance, and gradual degradation in the case of one or more failures.
         - Decisions are made by agents with the relevant information. These decisions are sent upward in the hierarchy only if there is a conflict of interest between agents at different hierarchies.
-  ![Hierarchical Organization](/docs/images/mas_hierarchical_agent_org.png)
+
+  ![Hierarchical Organization](https://github.com/UM-LPM/GIANT/raw/main/docs/images/mas_hierarchical_agent_org.png)
+
 - **Holonic Agent Organization:** A holon is a stable and coherent structure, similar or fractal in nature, made up of several holons as substructures, and is itself part of a larger network.
     - The hierarchical structure of the holon and its interactions have been used to model a large number of organizational behaviors in manufacturing and business fields.
     - In a holonic multi-agent system, an agent that appears as a single entity is composed of several sub-agents, which are **connected by commitments**.
@@ -120,7 +122,9 @@ The division of MAS based on **general agent organization**:
     - In a homogeneous multi-agent system, the selection may be random. In a heterogeneous architecture, the selection depends on the agent's capabilities. Formed holons can further merge into groups according to anticipated benefits in creating a coherent structure: **superholons**.
     - The abstraction of the internal workings of holons provides a **greater degree of freedom in choosing behaviors**.
     - The main disadvantage is the **lack of a model or knowledge of the internal architecture of the holons**, which makes it difficult for other agents to predict the subsequent actions of the holons.
-  ![Hierarchical Organization](/docs/images/mas_holonic_agent_org.png)
+
+  ![Hierarchical Organization](https://github.com/UM-LPM/GIANT/raw/main/docs/images/mas_holonic_agent_org.png)
+
 - **Coalitions:** In a coalition architecture, a group of agents temporarily joins together to increase the utility or performance of individual agents within the group.
     - The coalition ceases to exist once the goal is achieved.
     - Agents forming a coalition can have a **flat** or **hierarchical architecture**. In both cases, there may be a **leader agent**.
@@ -129,7 +133,9 @@ The division of MAS based on **general agent organization**:
     - Theoretically, by forming a single coalition containing all agents, the system's performance could be maximized; However, forming such a coalition is impractical due to communication and resource limitations.
     - The number of created coalitions should be kept to a minimum to reduce the costs associated with forming and dissolving a coalition group.
     - A coalition-based MAS may have better short-term efficiency than other agent architectures.
-  ![Hierarchical Organization](/docs/images/mas_coalition_agent_org.png)
+  
+![Hierarchical Organization](https://github.com/UM-LPM/GIANT/raw/main/docs/images/mas_coalition_agent_org.png)
+
 - **Team:** By design, it is similar to coalition architecture, but agents in the group collaborate to increase the overall performance of the team.
     - Interactions between agents in the group can be quite arbitrary, and the goals or roles assigned to individual agents may change over time based on improvements resulting from the team's performance.
     - Large teams allow for better situational awareness and more important information. However, this impacts the learning or integration of individual agents' experiences into a unified team framework.
