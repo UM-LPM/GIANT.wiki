@@ -3,7 +3,7 @@ The platform consists of three parts: **Unity**, **Web API**, and **EARS framewo
 ## Unity Setup
 1. Install Unity Hub from the official [website](https://unity.com/download).
 2. From the Unity Hub install the Unity LTS version for 2022 or higher.
-3. Clone the [repository](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/tree/platform_refactor) on your local machine from the GitHub.
+3. Clone the [repository](https://github.com/UM-LPM/GIANT/tree/platform_refactor) on your local machine from the GitHub.
 4. Add and open the cloned project in the Unity Hub.
 5. Configure Unity Editor (Edit -> Project Settings -> Physics) if the settings don't match the ones displayed in the image below.
    
