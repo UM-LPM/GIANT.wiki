@@ -16,4 +16,4 @@ GIANT is designed with a highly modular structure, ensuring that each component 
 - Manual solution testing, allowing human players to compete against AI agents
 - Visualization tools for comparing different methods
 
-For a detailed description of these functionalities see [GIANT overview](https://github.com/UM-LPM/GIANT/wiki/GenIATraP-Overview).
+For a detailed description of these functionalities see [GIANT overview](https://github.com/UM-LPM/GIANT/wiki/GIANT-Overview).
