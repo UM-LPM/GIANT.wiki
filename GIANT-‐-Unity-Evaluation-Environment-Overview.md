@@ -3,7 +3,7 @@ The **Unity Evaluation Environment** within GenIATraP is designed to provide a r
 The **Unity evaluation environment** builds upon many **established functionalities** and concepts from [**ML-Agents**](https://github.com/Unity-Technologies/ml-agents/tree/develop), a Unity-based framework designed to facilitate machine learning workflows within Unity. By adapting these concepts, GenIATraP extends the capabilities of the Unity environment to provide broader support for the evaluation and testing of different AI controller types, including **Neural Networks, Behavior Trees, Finite State Machines, and more**.
 
 The platform's integration with Unity allows for the seamless creation of complex environments and scenarios where AI agents can be trained, tested, and evaluated. Key features of this evaluation environment include:
-- **Customizable Problem Domains**: Platform enables easy addition of new **problem domains**, whether for game-like environments, robotics, or other real-life simulations. Users can modify environments to suit their specific evaluation needs.
+- **Customizable Problem Domains**: The Platform enables the easy addition of new **problem domains**, whether for game-like environments, robotics, or other real-life simulations. Users can modify environments to suit their specific evaluation needs.
 - **Flexible Parallelization**: Unity's integration supports various parallelization strategies, facilitating the **simultaneous training and evaluation** of multiple agents in diverse environments, thus optimizing computation time and efficiency.
 - **Extensible Architecture**: The Unity evaluation environment is designed to be highly extensible, allowing users to **add new components**, **sensor types**, **AI controllers**, and adjust simulation parameters without significant modifications to the core system.
 
@@ -14,7 +14,7 @@ An **Agent** in GenIATraP performs several key **tasks** within the evaluation p
 
 - **Perception**: The agent collects data from the environment through various **sensors**. Sensors can provide different types of input, such as visual data (via cameras), distance measurements (via raycast sensors), or environmental readings. These inputs form the **observations** that the agent uses to decide on subsequent actions.
 - **Decision-Making**: Based on the collected observations, the agent uses its **Agent Controller** to make decisions. These decisions determine the actions the agent will take in the environment (e.g., moving, interacting with objects, attacking opponents).
-- **Action Execution**: The agent performs actions based on its Controller’s decisions. The available action space is defined by the environment and can be either **discrete** (e.g., moving left, right, jumping) or **continuous** (e.g., steering, accelerating). The actions affect the environment and the agent's interactions within it.
+- **Action Execution**: The agent performs actions based on its Controller’s decisions. The available action space is defined by the environment and can be either **discrete** (e.g., moving left, right, or jumping) or **continuous** (e.g., steering or accelerating). The actions affect the environment and the agent's interactions within it.
 - **Reward Collection**: The agent receives **rewards** or **penalties** based on the outcomes of its actions. These rewards guide the agent’s learning process, incentivizing behaviors that lead to favorable outcomes and discouraging undesirable actions.
 - **Interaction with Other Agents/Objects**: Agents can also interact with other agents (**Multi-Agent Systems**) or objects within the environment. In competitive or cooperative scenarios, agents may need to assess and respond to the actions of other agents, leading to complex **Multi-Agent dynamics**.
 
@@ -54,7 +54,7 @@ Problem-specific components extend the base agent functionalities to support uni
     - **Ammo Management**: Controls available ammunition for attacks.
     - **Shield System**: Determines active defensive capabilities.
 
-Each problem domain defines its own specialized components to support complex interactions and decision-making processes.
+Each problem domain defines its specialized components to support complex interactions and decision-making processes.
 
 ## Individual
 An **Individual** is a fundamental **unit** that undergoes evaluation within the evaluation environment. In the context of Genetic Programming, an individual represents a single **solution** within a population. Each individual comprises an array of **Agent Controllers**, which can be either **AI Controllers** or **Manual Controllers**.
@@ -67,7 +67,7 @@ For example, in the **soccer problem domain**, a homogeneous individual would re
 ### Teams and Matches
 When multiple individuals are grouped together, they form a **Team**. In a team-based setup, agents (representing individuals) must **cooperate** to achieve a common objective. In many problem domains, effective teamwork is essential, as the goal **cannot be achieved through individual effort alone**.
 
-Once teams are defined, they can participate in a **Match**. A match consists of at least one team and each team consists of at least on individual, depending on the requirements of the specific problem domain. Currently, different teams operate **independently**, meaning that inter-team cooperation is not supported—each team functions autonomously within its own strategy.
+Once teams are defined, they can participate in a **Match**. A match consists of at least one team, and each team consists of at least one individual, depending on the requirements of the specific problem domain. Currently, different teams operate **independently**, meaning that inter-team cooperation is not supported—each team functions autonomously within its own strategy.
 
 ![Individual Scheme](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/blob/main/docs/images/individual_scheme.png?raw=true)
 
@@ -82,7 +82,7 @@ A **Simulation** is one of the core processes through which predefined matches a
 ### Spawner
 The platform includes two primary types of **Spawners**:
 
-1. **Match Spawner** – Handles spawning of individuals and teams for a simulation.
+1. **Match Spawner** – Handles the spawning of individuals and teams for a simulation.
 2. **Additional Data Spawner** – Manages the spawning of supplementary objects (e.g., items, obstacles, or interactive elements).
 
 Both spawners include **respawn mechanisms**, which are useful in scenarios such as resetting player positions and respawning a soccer ball when a goal is scored. The spawner system is designed to be **easily extendable**, allowing for problem domain-specific adaptations.
@@ -99,7 +99,7 @@ The **Environment Controller** acts as the **central orchestration component** o
 - The **problem domain logic** governing the environment.
 
 ### Simulation Workflow
-0. **Pre-Init** – Evaluation request is made and the Environment Controller is loaded.
+0. **Pre-Init** – An Evaluation request is made, and the Environment Controller is loaded.
 1. **Initialization** – The Environment Controller loads the required data from the **Main Configuration** and sets up the simulation.
 2. **Spawning** – Agents and all necessary objects are instantiated within the environment.
 3. **Execution** – The simulation progresses through **fixed updates**, where agent behaviors, interactions, and physics-based calculations (such as collisions) are processed.
@@ -125,7 +125,7 @@ The **Communicator** class is a central component responsible for managing the c
 
 #### 1. **Singleton Implementation**
 
-Ensures only one instance of **Communicator** exists in one Unity program (built game) instance. If multiple instances of Unity program are used, then each instance requires it's own **Communicator**.
+Ensures only one instance of **Communicator** exists in one Unity program (built game) instance. If multiple instances of the Unity program are used, then each instance requires its own **Communicator**.
 
 #### 2. **Configuration Management**
 
@@ -158,7 +158,7 @@ The **Coordinator** has three primary functions:
 
 1. **Handling HTTP Requests**
     - It hosts an HTTP server that listens for incoming evaluation requests.
-    - It receives requests from the **Web API**), processes the request, and returns evaluation results.
+    - It receives requests from the **Web API**, processes the request, and returns evaluation results.
     - It ensures that evaluation tasks are handled asynchronously and efficiently.
 2.  **Configuring and Managing Individuals**
     - It loads individuals from JSON files or Scriptable Objects (depending on the **Environment Controller** setup).
@@ -171,7 +171,7 @@ The **Coordinator** has three primary functions:
 The **Coordinator** interacts with several key components in the system:
 - **Web API** - The **Coordinator** handles all the requests, sent from the **WebAPI** and delegates them forward to active **Communicators**. 
 - **Communicator** - The **Communicator** is responsible for evaluating batches of individuals that were sent from the **Coordinator**. 
-- **Evaluators** - The **Coordinator** delegates the actual evaluation process to an appropriate evaluator, based on the configured evaluation type. The possible evaluators include:
+- **Evaluators** - The **Coordinator** delegates the actual evaluation process to an appropriate evaluator based on the configured evaluation type. The possible evaluators include:
 	- **Simple Evaluator**: A direct fitness evaluation without additional structure.
 	- **Tournament Evaluator**: Organizes matches between individuals and ranks them based on performance.
 	- **Rating Evaluator**: Uses a rating system (e.g., TrueSkill, Elo, or Glicko2) to assess individual skill levels over time.
@@ -189,7 +189,7 @@ The **Coordinator** can be configured using various parameters, allowing users t
 1. The **Web API** sends a request to the **Coordinator**, providing a set of **Individuals** to be evaluated.
 2. The **Coordinator** retrieves the specified individuals from either a JSON file or Scriptable Objects.
 3. The **Coordinator** initializes the appropriate **Evaluator**, which organizes the required **Matches** and distributes them to all available **Communicators**.
-4. **Communicators** evaluates all matches and return the results back to the **Coordinator**.
+4. **Communicators** evaluate all matches and return the results to the **Coordinator**.
 5. Once all **Communicators** have submitted their results, the **Coordinator** compiles the data and sends the final evaluation results back to the **Web API**.
 
 ![Coordinator Scheme](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/blob/main/docs/images/coordinator_scheme.png?raw=true)
