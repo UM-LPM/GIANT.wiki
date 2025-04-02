@@ -27,4 +27,4 @@ Popular machine learning frameworks have active developer communities that contr
 **GIANT** is designed to be **framework-agnostic**, meaning it can integrate with multiple machine learning frameworks. Currently, it primarily supports the [**EARS (Evolutionary Algorithm Rating System) framework**](https://github.com/UM-LPM/EARS). Nevertheless, the framework can be easily extended with any other machine learning framework, such as DEEP, PyTorch, TensorFlow, and others.
 
 ## Summary
-Currently, **EARS** is the primary machine learning framework integrated with GIANT, providing advanced evolutionary algorithm-based training for AI agents. However, the platform is designed to support multiple ML frameworks, making it **flexible and extensible** for a variety of AI research needs.
+Currently, **EARS** is the only machine learning framework integrated in GIANT, providing advanced evolutionary algorithm-based training for AI agents. However, the platform is designed to support multiple ML frameworks, making it **flexible and extensible** for a variety of AI research needs.
