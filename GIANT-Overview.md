@@ -4,7 +4,7 @@ Agents can be trained in both **Single** and **Multi-Agent** scenarios, leveragi
 
 GIANT bridges AI research and game development, providing a structured environment where new AI techniques can be tested, benchmarked, and refined within interactive and dynamic simulations.
 
-So if you are an AI researcher, game developer, or hobbyist—you may have different goals when using GIANT. To ease your transition, we provide background materials covering key concepts in **[machine learning](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/wiki/Introduction-to-Machine-Learning)**, **[game design](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/wiki/Basics-of-Game-Design)**, **[AI controllers](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/wiki/AI-Controllers)** and more. If you're new to any of these topics, we highly recommend reviewing these resources before getting started.
+So if you are an AI researcher, game developer, or hobbyist—you may have different goals when using GIANT. To ease your transition, we provide background materials covering key concepts in **[machine learning](https://github.com/UM-LPM/GIANT/wiki/Introduction-to-Machine-Learning)**, **[game design](https://github.com/UM-LPM/GIANT/wiki/Basics-of-Game-Design)**, **[AI controllers](https://github.com/UM-LPM/GIANT/wiki/AI-Controllers)** and more. If you're new to any of these topics, we highly recommend reviewing these resources before getting started.
 
 The rest of this documentation provides a deep dive into GIANT, including its core components, training methodologies, and implementation details. By the end, you’ll have a clear understanding of how to use the platform effectively. Subsequent sections will walk you through setting up and using GIANT for your projects.
 
@@ -17,7 +17,7 @@ The **Machine Learning framework** encompasses a sophisticated suite of algorith
 
 **Web API** serves to effectively bridge the **ML frameworks** and **Evaluation Environments**. Its primary objective is to translate individual representations of solutions within the ML framework into formats (such as programs or trees) that can be interpreted and evaluated by the Evaluation Environment. Subsequently, it relays pertinent information concerning the success of these solutions back to the ML framework.
 
-![Platform General Idea](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/blob/main/docs/images/platform_general_idea.png?raw=true)
+![Platform General Idea](https://github.com/UM-LPM/GIANT/blob/main/docs/images/platform_general_idea.png?raw=true)
 
 # Optimization Process (Example with EARS framework and Unity Game engine)
 
@@ -29,7 +29,7 @@ The optimization process initiates within the **EARS framework**, where the init
 
 ## 3. Evaluation
 - Upon receiving the request, the **Coordinator** module retrieves all **Individuals** from the designated source file and initiates the evaluation process.
-- Based on the configuration, matches are generated, including all individuals. There exist different [types of evaluators](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/wiki/GIANT-%E2%80%90-Unity-Evaluation-Environment-Overview), each creating different types of matches.
+- Based on the configuration, matches are generated, including all individuals. There exist different [types of evaluators](https://github.com/UM-LPM/GIANT/wiki/GIANT-%E2%80%90-Unity-Evaluation-Environment-Overview), each creating different types of matches.
 - Depending on the number of **Unity instances** and **matches**, the **Coordinator** distributes the matches across all instances (each instance receives an equal amount of matches to evaluate). Each Unity instance contains a **Communicator**, whose task is to coordinate the evaluation inside the instance and upon successful evaluation forward the match results.
 - The **Communicator** iterates through the matches and, based on the configuration, loads corresponding scenes for evaluation. Scene loading persists until either all matches are in the evaluation process or the maximum batch size is attained. When all matches are executed, the match results are forwarded to the **Coordinator**.
 ## 4. Simulation Execution
@@ -43,4 +43,4 @@ The optimization process initiates within the **EARS framework**, where the init
 
 Full optimization process is shown on the image below:
 
-![Platform optimization process](https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/blob/main/docs/images/platform_architecture.png?raw=true)
+![Platform optimization process](https://github.com/UM-LPM/GIANT/blob/main/docs/images/platform_architecture.png?raw=true)
