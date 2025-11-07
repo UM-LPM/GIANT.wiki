@@ -1,4 +1,4 @@
-<img width="250" src="https://github.com/UM-LPM/GIANT/blob/main/GIANT_logo.png?raw=true" />
+<img width="250" src="https://github.com/UM-LPM/GIANT/blob/giant_develop/GIANT_logo.png?raw=true" />
 
 The **General Intelligent AgeNt Trainer (GIANT)** is an open-source project that provides a flexible architecture for training intelligent agents using various machine learning techniques in diverse simulation environments. The platform’s primary objective is to integrate advanced existing solutions, such as metaheuristic frameworks and game engines, to streamline the training and evaluation process.
 
