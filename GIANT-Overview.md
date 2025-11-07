@@ -13,9 +13,9 @@ The conceptual platform comprises three fundamental components: a **Machine Lear
 
 The **Machine Learning framework** encompasses a sophisticated suite of algorithms tailored to optimize Single-agent and Multi-agent Systems. Currently, among these frameworks is only EARS, which offers genetic programming algorithms tuned for Single-agent and Multi-agent optimization tasks.
 
-**Evaluation Environments** contain a diverse set of problems that replicate real-world challenges encountered in Single-Agent and Multi-Agent Systems.
+**Evaluation Environment** contains a diverse set of problems that replicate real-world challenges encountered in Single-Agent and Multi-Agent Systems.
 
-**Web API** serves to effectively bridge the **ML frameworks** and **Evaluation Environments**. Its primary objective is to translate individual representations of solutions within the ML framework into formats (such as programs or trees) that can be interpreted and evaluated by the Evaluation Environment. Subsequently, it relays pertinent information concerning the success of these solutions back to the ML framework.
+**Web API** serves to effectively bridge the **ML frameworks** and **Evaluation Environment**. Its primary objective is to translate individual representations of solutions within the ML framework into formats (such as programs or trees) that can be interpreted and evaluated by the Evaluation Environment. Subsequently, it relays pertinent information concerning the success of these solutions back to the ML framework.
 
 ![Platform General Idea](https://github.com/UM-LPM/GIANT/blob/main/docs/images/platform_general_idea.png?raw=true)
 
