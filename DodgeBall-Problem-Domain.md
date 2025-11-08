@@ -23,7 +23,7 @@ Agents perceive their surroundings using a Ray Perception Sensor, identical to t
 
 <center><img src="https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/blob/main/docs/images/dodgeballProblemDomain/dodgeball_domain_object_detection.png?raw=true" alt="Dodgeball Object Detection" width="400"/></center>
 
-### Fitness Evaluation
+## Fitness Evaluation
 Fitness evaluation in the Dodgeball problem domain is designed to measure how effectively an agent contributes to its team’s success, emphasizing accuracy, survivability, and strategic play. Key fitness components include:
 - HitsScored: A large reward for successfully hitting an opponent with a ball, rewarding accuracy and offensive performance.
 - HitsTaken: A penalty for being hit by an opponent’s ball, encouraging agents to avoid projectiles and position strategically.
