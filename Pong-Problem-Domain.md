@@ -25,7 +25,7 @@ Agents perceive their surroundings using a Ray Perception Sensor. A configurable
 
 <center><img src="https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/blob/main/docs/images/pongProblemDomain/pong_domain_object_detection.png?raw=true" alt="Pong Object Detection" width="400"/></center>
 
-### Fitness Evaluation
+## Fitness Evaluation
 Fitness evaluation in the Pong problem domain focuses on precision and strategic control. It rewards agents that effectively defend their area and successfully score against opponents. Key fitness components include:
 - PointsScored: A large reward for successfully directing the ball into an opponent’s area, rewarding offensive success.
 - PointsConceded: A penalty for allowing the ball to enter the agent’s area, promoting defensive stability.
