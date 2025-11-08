@@ -1,4 +1,4 @@
-The BoxTact problem domain is a single-agent puzzle-solving environment inspired by the classic Sokoban game. The agent operates in a 2D grid-based world and must strategically push boxes onto their designated target positions. The objective is to move all boxes to their correct locations using the fewest possible moves. This domain is ideal for evaluating agents that exhibit spatial reasoning, planning, and decision-making in discrete environments.
+The **BoxTact **problem domain is a single-agent puzzle-solving environment inspired by the classic Sokoban game. The agent operates in a 2D grid-based world and must strategically push boxes onto their designated target positions. The objective is to move all boxes to their correct locations using the fewest possible moves. This domain is ideal for evaluating agents that exhibit spatial reasoning, planning, and decision-making in discrete environments.
 
 <center><img src="https://github.com/UM-LPM/GeneralTrainingEnvironmentForMAS/blob/main/docs/images/boxtactProblemDomain/boxtact_problem_domain_main.png?raw=true" alt="BoxTact" width="500"/></center>
 
