@@ -159,7 +159,7 @@ After completion, use the Stats tab to inspect:
 
 
 # Example: RoboStrike (Multi-Agent)
-The [RoboStrike problem domain](https://github.com/UM-LPM/GIANT/wiki/Robostrike-Problem-Domain) is a competitive multi-agent domain in which two tank agents compete in a 1v1 scenario, collecting power-ups such as ammo, health, and shields while attempting to destroy their opponent. In this example, agents are evolved using a Coevolutionary Algorithm (CoEA) with rating-based evaluation (e.g., TrueSkill) and master tournaments enabled.
+The [RoboStrike problem domain](https://github.com/UM-LPM/GIANT/wiki/Robostrike-Problem-Domain) is a competitive multi-agent domain in which two tank agents compete in a 1v1 scenario, collecting power-ups such as ammo, health, and shields while attempting to destroy their opponent. In this example, agents are evolved using a Coevolutionary Algorithm (CoEA) with rating-based evaluation (TrueSkill) and master tournaments enabled.
 
 ## Key Differences from the Single-Agent Setup
 - `ExecuteMasterTournaments = true` (+ UnityConfigurationMasterTournamentGraph)
