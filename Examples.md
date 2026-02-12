@@ -1,1 +1,5 @@
-# Examples
+This page demonstrates the application of the GiANT platform for optimizing agents in both single-agent and multi-agent scenarios. For the single-agent scenario, the Collector simulation environment is employed, where agents are tasked with gathering items distributed across the grid while minimizing travel time and avoiding obstacles. For the multi-agent scenario, the GIANT platform is used to evolve a population of individuals using the Coevolutionary Algorithm (CoEA) in the RoboStrike simulation environment. RoboStrike is a competitive multi-agent environment in which two agents, represented as tanks, compete against each other. Agent must collect power-ups, such as ammo, health, and shields, to defeat their opponent.
+
+# Example: Collector (Single-Agent)
+
+# Example: Collector (Multi-Agent)
