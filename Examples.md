@@ -129,8 +129,8 @@ Example configuration:
 > 	],
 > 	"FinalMasterTournamentsConfiguration": {}
 > }
-> `
-``
+> ```
+
 ### 2. Start WebAPI
 Launch the GIANT WebAPI service 
 
@@ -155,7 +155,7 @@ After completion, use the Stats tab to inspect:
 - Best individuals
 - Population statistics
 
-> <img width="1765" height="899" alt="ears_gui_tab2" src="https://github.com/user-attachments/assets/72406b78-c7d3-4a17-8e67-183ee2157fae" />
+> <img width="1765" height="899" alt="ears_gui_tab2 - Copy" src="https://github.com/user-attachments/assets/ea049659-23ab-4ebf-843f-1af5b1eee8bf" />
 
 
 # Example: RoboStrike (Multi-Agent)
