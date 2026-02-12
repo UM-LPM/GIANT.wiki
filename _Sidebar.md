@@ -21,4 +21,4 @@
 - [GIANT - Evaluation Environments](https://github.com/UM-LPM/GIANT/wiki/GIANT-%E2%80%90-Evaluation-Environment)
 	- [Unity Overview](https://github.com/UM-LPM/GIANT/wiki/GIANT-%E2%80%90-Unity-Evaluation-Environment-Overview)
 - [GIANT - Web API](https://github.com/UM-LPM/GIANT/wiki/GIANT-%E2%80%90-Web-API)
-- [Examples - Optimizing Agents with GiANT](https://github.com/UM-LPM/GIANT/wiki/Examples:-Optimizing-Agents-with-GiANT)
+- [Examples - Optimizing Agents with GiANT](https://github.com/UM-LPM/GIANT/wiki/Examples-‐-Optimizing-Agents-with-GiANT)
