@@ -1,6 +1,6 @@
 This page demonstrates how to use the GiANT platform to optimize agent behaviors in both:
 - **Single-agent environments** (Collector problem domain)
-- **Multi-agent competitive environments** (RoboStrike problem domain with coevolution)
+- **Multi-agent competitive environments** (RoboStrike problem domain)
 
 The examples illustrate the full workflow: configuration definition, execution of the evolutionary process using EARS, and inspection of results. Both examples demonstrate how the platform can be utilized to optimize Behavior Trees using Genetic Programming.
 
