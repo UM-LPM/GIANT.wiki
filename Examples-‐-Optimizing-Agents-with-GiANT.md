@@ -24,110 +24,110 @@ Create a JSON configuration file specifying:
 Example configuration:
 
 > ```json
-> { 
-> 	"CoordinatorURI": "http://localhost:4000/",
-> 	"EvalEnvInstanceURIs": "http://localhost:4444/, http://localhost:4445/, http://localhost:4446/",
-> 	"DestinationFilePath": "...\\Collector\\",
-> 	"JsonBodyDestFilePath": "...\\jsonBody.json",
-> 	"ImagePath": "...\\images\\",
-> 	"UnityGameFile": "GIANT.exe",
-> 	"UnityExeLocation": "...\\Builds\\",
-> 	"UnityConfigDestFilePath": "...\\conf.json",
-> 	"MultiConfigurationPrograssDataFilePath": "...\\multiConfigurationPrograssData.ser",
-> 	"ExecuteMasterTournaments": false,
-> 	"BuildConvergenceGraphs": false,
-> 	"ExecuteFinalMasterTournaments": false,
-> 	"InitialSeed": 123456,
-> 	"SetInitialSeedForEachConfigurationRun": true,
-> 	"Configurations": [
-> 		{
-> 			"Name": "Collector",
-> 			"NumberOfReruns": 1,
-> 			"EARSConfiguration": {
-> 				"AlgorithmType": 2,
-> 				"ProblemType": 1,
-> 				"ProblemName": "Collector",
-> 				"FitnessEvaluations": 2100,
-> 				"Generations": 0,
-> 				"PopSize": 100,
-> 				"CrossoverProb": 0.75,
-> 				"MutationProb": 0.25,
-> 				"NumOfTournaments": 2,
-> 				"MinTreeDepth": 5,
-> 				"MaxTreeStartDepth": 6,
-> 				"MaxTreeEndDepth": 10,
-> 				"MaxTreeSize": 50,
-> 				"ElitismProb":  0.05,
-> 				"SeqSelNumOfChildren": 3,
-> 				"TargetGameObjectCount": 3,
-> 				"InitPopGeneratorMethod": "Random",
-> 				"Functions": "behaviour.tree.Sequencer,behaviour.tree.Selector,behaviour.tree.Inverter",
-> 				"Terminals": "behaviour.tree.sensors.RayHitObject,behaviour.tree.movement.MoveForward,behaviour.tree.movement.Rotate",
-> 				"FeasibilityControlOperators": ["GPTreeExpansionOperator-{}","GPDepthBasedTreePruningOperator-{}"],
-> 				"BloatControlOperators": [],
-> 				"ProblemEvaluatorType": 1,
-> 				"LastEvalIndividualFitnessesRatingCompositionType": 0,
-> 				"HallOfFameSize": 0,
-> 				"RequiredEvalsCalcMethod": "POP_SIZE",
-> 				"RequiredEvalsCalcMethodParams": {
-> 					"EvalsPerMatch": 1
-> 				}
-> 			},
-> 			"EncapsulatedNodeDefinitions": [],
-> 			"UnityConfiguration": {
-> 				"AutoStart": true,
-> 				"ProblemDomain": "Collector",
-> 				"CoordinatorURI": "http://localhost:4000/",
-> 				"IndividualsSourceJSON": "...\\Collector\\",
-> 				"IndividualsSourceSO": "Assets\\Resources\\SOs\\Collector",
-> 				"ConvertSOToJSON": false,
-> 				"StartCommunicatorURI": "http://localhost:4444/",
-> 				"TimeScale": 15,
-> 				"FixedTimeStep": 0.02,
-> 				"RerunTimes": 1,
-> 				"InitialSeed": 963852,
-> 				"Render": false,
-> 				"RandomSeedMode": 1,
-> 				"SimulationSteps": 3000,
-> 				"SimulationTime": 0,
-> 				"DebugCategories": [],					  
-> 				"IncludeEncapsulatedNodesToFreqCount": false,
-> 				"EvaluatorType": 0, 
-> 				"RatingSystemType": -1,
-> 				"CreateNewTeamsEachRound": false,
-> 				"CompetitionOrganizationType": -1,
-> 				"CompetitionRounds": -1,
-> 				"TeamsPerMatch": 1,
-> 				"TeamSize": 1,
-> 				"SwapCompetitionMatchTeams": false,
-> 				"IncludedEnvironments": ["Base"],
-> 				"MaxSimultaneousEnvironments": 20,
-> 				"IncludeNodeCallFrequencyCounts": false,
-> 				"ProblemConfiguration": {
-> 					"DecisionRequestInterval": 2,
-> 					"ArenaRadius": 18,
-> 					"ArenaOffset": 0.0,
-> 					"AgentMoveSpeed": 10,
-> 					"AgentRotationSpeed": 180,
-> 					"GameMode": 1,
-> 					"StartNumberOfTargets": 1,
-> 					"TargetMinDistanceFromAgents": 10,
-> 					"TargetToTargetMinDistance": 10,
-> 					"MaxTargets": 10,
-> 					"RayHitObjectDetectionType": 1,
-> 					"TargetGameObjects": "Wall,Obstacle,Object1"
-> 				},
-> 				"FitnessValues": 
-> 				{ 
-> 					"SectorExploration": -50,
-> 					"TargetsAcquired": -500
-> 				}
-> 			},
-> 			"UnityConfigurationMasterTournamentGraph": {},
-> 			"UnityConfigurationConvergenceGraph": {}
-> 		}
-> 	],
-> 	"FinalMasterTournamentsConfiguration": {}
+> {
+>     "CoordinatorURI": "http://localhost:4000/", // URI where the GIANT coordinator service listens
+>     "EvalEnvInstanceURIs": "http://localhost:4444/, http://localhost:4445/, http://localhost:4446/", // URIs of simulation environment instances for evaluation
+>     "DestinationFilePath": "...\\Collector\\", // Directory where individuals will be stored
+>     "JsonBodyDestFilePath": "...\\jsonBody.json", // File path for storing JSON body of evaluation data
+>     "ImagePath": "...\\images\\", // Directory to save images generated during experiments
+>     "UnityGameFile": "GIANT.exe", // Name of the Unity executable for the simulation
+>     "UnityExeLocation": "...\\Builds\\", // Folder where the Unity executable is located
+>     "UnityConfigDestFilePath": "...\\conf.json", // File path where Unity configuration JSON is written
+>     "MultiConfigurationPrograssDataFilePath": "...\\multiConfigurationPrograssData.ser", // Serialized file to store experiment
+>     "ExecuteMasterTournaments": false, // Run master tournaments after experiments
+>     "BuildConvergenceGraphs": false, // Generate convergence graphs after optimization
+>     "ExecuteFinalMasterTournaments": false, // Run final master tournament on best solutions from all configurations and runs
+>     "InitialSeed": 123456, // Base seed for random number generation
+>     "SetInitialSeedForEachConfigurationRun": true, // Reset the seed for each configuration run
+>     "Configurations": [
+>         {
+>             "Name": "Collector", // Name of the current configuration
+>             "NumberOfReruns": 1, // How many times to rerun this configuration
+>             "EARSConfiguration": {
+>                 "AlgorithmType": 2, // Type of algorithm (DGP, EGP, PENGP)
+>                 "ProblemType": 1, // Type of problem (Symbolic Regression Problem, Behavior Tree Problem)
+>                 "ProblemName": "Collector", // Name of the problem
+>                 "FitnessEvaluations": 2100, // Total number of fitness evaluations
+>                 "Generations": 0, // Number of generations (0 if determined by fitness evaluations)
+>                 "PopSize": 100, // Population size
+>                 "CrossoverProb": 0.75, // Probability of crossover
+>                 "MutationProb": 0.25, // Probability of mutation
+>                 "NumOfTournaments": 2, // Tournament size for tournament selection
+>                 "MinTreeDepth": 5, // Minimum depth of GP trees
+>                 "MaxTreeStartDepth": 6, // Maximum depth when initializing trees
+>                 "MaxTreeEndDepth": 10, // Maximum depth allowed for evolved trees
+>                 "MaxTreeSize": 50, // Maximum number of nodes per tree
+>                 "ElitismProb": 0.05, // Probability of preserving top individuals without modification
+>                 "SeqSelNumOfChildren": 3, // Number of children produced by sequential selection
+>                 "TargetGameObjectCount": 3, // Number of gameObjects in the simulation environment 
+>                 "InitPopGeneratorMethod": "Random", // Method for generating initial population
+>                 "Functions": "behaviour.tree.Sequencer,behaviour.tree.Selector,behaviour.tree.Inverter", // List of allowed GP function nodes
+>                 "Terminals": "behaviour.tree.sensors.RayHitObject,behaviour.tree.movement.MoveForward,behaviour.tree.movement.Rotate", // List of terminal nodes
+>                 "FeasibilityControlOperators": ["GPTreeExpansionOperator-{}", "GPDepthBasedTreePruningOperator-{}"], // Operators to control solution feasibility
+>                 "BloatControlOperators": [], // Operators to prevent tree bloat
+>                 "ProblemEvaluatorType": 1, // Type of problem evaluator (Simple, Complex)
+>                 "LastEvalIndividualFitnessesRatingCompositionType": 0, // How fitness is aggregated across evaluations
+>                 "HallOfFameSize": 0, // Hall of Fame size
+>                 "RequiredEvalsCalcMethod": "POP_SIZE", // Method for calculating required evaluations
+>                 "RequiredEvalsCalcMethodParams": {
+>                     "EvalsPerMatch": 1 // Number of evaluations per match
+>                 }
+>             },
+>             "EncapsulatedNodeDefinitions": [], // Definitions of custom encapsulated GP nodes
+>             "UnityConfiguration": {
+>                 "AutoStart": true, // Auto-start of Unity simulation
+>                 "ProblemDomain": "Collector", // Simulation environment
+>                 "CoordinatorURI": "http://localhost:4000/", // URI of coordinator Unity should connect to
+>                 "IndividualsSourceJSON": "...\\Collector\\", // Path to JSON files with individuals for evaluation
+>                 "IndividualsSourceSO": "Assets\\Resources\\SOs\\Collector", // Path to Unity ScriptableObjects containing individuals
+>                 "ConvertSOToJSON": false, // Whether to convert ScriptableObjects to JSON automatically
+>                 "StartCommunicatorURI": "http://localhost:4444/", // URI for Unity to start communication with
+>                 "TimeScale": 15, // Time scale of the simulation
+>                 "FixedTimeStep": 0.02, // Unity physics fixed timestep
+>                 "RerunTimes": 1, // Number of times to rerun simulation
+>                 "InitialSeed": 963852, // Seed for Unity simulation
+>                 "Render": false, // Whether to render visuals
+>                 "RandomSeedMode": 1, // Random seed selection mode
+>                 "SimulationSteps": 3000, // Number of simulation steps per run
+>                 "SimulationTime": 0, // Maximum simulation time (0 = is defined by SimulationSteps)
+>                 "DebugCategories": [], // Categories of debug information to log
+>                 "IncludeEncapsulatedNodesToFreqCount": false, // Whether to include encapsulated nodes in frequency count
+>                 "EvaluatorType": 0, // Type of evaluator used by Unity (simple, competition-based, rating-based)
+>                 "RatingSystemType": -1, // Type of rating system (0 = TrueSkil, 1 = Glicko2, 2 = Elo, -1 = none)
+>                 "CreateNewTeamsEachRound": false, // Whether to generate new teams for each round
+>                 "CompetitionOrganizationType": -1, // (0 = RoundRobin, 1 = SwissSystem, 2 = LastVsAll, 3 = SingleElimination, 4 = DoubleElimination, 5 = KRandomOpponents, 6 = SimilarStrengthOpponentSelection)
+>                 "CompetitionRounds": -1, // Number of rounds in competition
+>                 "TeamsPerMatch": 1, // Number of teams per match
+>                 "TeamSize": 1, // Number of individuals per team
+>                 "SwapCompetitionMatchTeams": false, // Swap teams during competitions
+>                 "IncludedEnvironments": ["Base"], // Names of included environments
+>                 "MaxSimultaneousEnvironments": 20, // Maximum number of environments running in parallel
+>                 "IncludeNodeCallFrequencyCounts": false, // Count node calls during simulation
+>                 "ProblemConfiguration": {
+>                     "DecisionRequestInterval": 2, // Steps between AI decision requests
+>                     "ArenaRadius": 18, // Radius of the arena
+>                     "ArenaOffset": 0.0, // Offset for arena placement
+>                     "AgentMoveSpeed": 10, // Agent movement speed
+>                     "AgentRotationSpeed": 180, // Agent rotation speed
+>                     "GameMode": 1, // Game mode (0 = single-targe, 1 = multi-target)
+>                     "StartNumberOfTargets": 1, // Number of targets at start
+>                     "TargetMinDistanceFromAgents": 10, // Minimum distance from agents for target spawn
+>                     "TargetToTargetMinDistance": 10, // Minimum distance between targets
+>                     "MaxTargets": 10, // Maximum number of targets allowed
+>                     "RayHitObjectDetectionType": 1, // Raycast detection type
+>                     "TargetGameObjects": "Wall,Obstacle,Object1" // Detectable game objects
+>                 },
+>                 "FitnessValues": { 
+>                     "SectorExploration": -50, // Fitness for explored sectors
+>                     "TargetsAcquired": -500 // Fitness for collected targets
+>                 }
+>             },
+>             "UnityConfigurationMasterTournamentGraph": {}, // Unity config for master tournament graphs
+>             "UnityConfigurationConvergenceGraph": {} // Unity config for convergence graphs
+>         }
+>     ],
+>
+>     "FinalMasterTournamentsConfiguration": {} // Configuration for final master tournaments
 > }
 > ```
 
